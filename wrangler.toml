@@ -4,6 +4,6 @@ compatibility_date = "2026-06-16"
 compatibility_flags = ["nodejs_compat"]
 
 
-[kv_namespaces]
+[[kv_namespaces]]
 binding = "kv"
 id = "43f9e02ae56a47c6b15e82aadf6aa0e7"
